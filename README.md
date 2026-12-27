@@ -56,6 +56,8 @@ Posting media keys requires the **calling process** to have Accessibility access
 
 ## Development
 
+Development needs Node.js `^22.18`, `^24.11` or `>=26` (required by tsup 9 and vitest 5).
+
 ```sh
 git clone https://github.com/kud/macos-media-keys.git
 cd macos-media-keys
